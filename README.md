@@ -46,7 +46,7 @@ Uninstalling Dewdrop deletes everything it kept on your phone.
 
 ## Children
 
-Dewdrop isn't aimed at children and collects no data about anyone.
+Dewdrop isn't aimed at children. Its maker receives no data about anyone, and what you can choose to send to others is listed above.
 
 ## Changes and contact
 
